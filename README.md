@@ -38,9 +38,8 @@ It provides CRUD operations, layered architecture (Controller → Service → Re
 | Language | Java 17 |
 | Framework | Spring Boot 3.x |
 | ORM | Hibernate / Spring Data JPA |
-| Database | H2 / MySQL |
-| Build Tool | Maven / Gradle |
-| API Docs | Swagger / Springdoc OpenAPI |
+| Database | MONGO DB |
+| Build Tool | Maven  |
 
 ---
 
@@ -56,7 +55,7 @@ src/
 ┃ ┃ ┗ dto/
 ┃ ┗ resources/
 ┃ ┣ application.properties
-┃ ┗ data.sql
+┃ 
 ┗ test/
 
 ---
@@ -65,11 +64,11 @@ src/
 
 | Method | Endpoint | Description |
 |--------|-----------|-------------|
-| GET | `/api/items` | Get all items |
-| GET | `/api/items/{id}` | Get item by ID |
-| POST | `/api/items` | Add new item |
-| PUT | `/api/items/{id}` | Update item |
-| DELETE | `/api/items/{id}` | Delete item |
+| GET | `/journal/getAll` | Get all items |
+| GET | `/journal/getOne/{id}` | Get item by ID |
+| POST | `/journal/add` | Add new item |
+| PUT | `/journal/update/{id}` | Update item |
+| DELETE | `/journal/delete/{id}` | Delete item |
 
 ---
 
@@ -84,7 +83,7 @@ src/
 ### ▶️ Steps
 ```bash
 # 1️⃣ Clone this repository
-git clone https://github.com/abhijeetIT/SpringBoot-GeneralAPI.git
+git clone https://github.com/abhijeetIT/Simple-RestApi-SpringBoot
 
 # 2️⃣ Navigate to project folder
 cd SpringBoot-GeneralAPI
